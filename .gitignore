@@ -1,0 +1,8 @@
+.base/
+.venv/
+venv/
+__pycache__/
+.idea/
+*.pyc
+*.db
+test.txt
